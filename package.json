@@ -1,0 +1,12 @@
+{
+  "name": "equalis-prototype",
+  "version": "2.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "build": "node scripts/build.mjs",
+    "lint": "node --check app.js && node --check data.js && node --check components.js && node --check teacher-view.js && node --check v2.js && node --check roles.js",
+    "test": "node --test scripts/data.test.mjs"
+  }
+}
